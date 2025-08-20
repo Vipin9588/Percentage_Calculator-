@@ -1,0 +1,64 @@
+ body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:linear-gradient(to right, rgb(228, 255, 202), rgb(171, 255, 199) ,rgb(152, 234, 255));
+        }
+
+        #card{
+            box-shadow: 0 0 2px;
+            padding: 1.2rem;
+            width: 45%;
+            background-color: white;
+            border-radius: 20px;
+        }
+
+        #childCard{
+           gap: 20px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+     
+        input{
+            width: 100%;
+        }
+
+        #numberInput{
+            height: 2.5rem;
+            font-size: large;
+            background:linear-gradient(to right,whitesmoke,rgb(170, 231, 255),rgb(129, 240, 255));
+            border: none;
+            border-radius: 10px;
+        }
+
+        #resultButton{
+            padding: 8px;
+            font-size: large;
+            background-color: black;
+            color: whitesmoke;
+            border-radius: 10px;
+        }
+
+        #range{
+            height: 2.5rem;
+            background:linear-gradient(to right,whitesmoke,rgb(170, 231, 255),rgb(129, 240, 255));
+           appearance: none;
+           padding: 2px;
+             border-radius: 10px;
+
+        }
+
+        #range::-webkit-slider-thumb{
+            appearance: none;
+            height: 40px;
+            width: 40px;
+            background-color: rgb(131, 255, 29);
+            border-radius: 50%;
+        }
+
+        #resultBox,#Percentage{
+         font-size:large;
+        }
